@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <h1 style="text-align: center;">Student Registration Form </h1>
+    <style>
+      label{
+        margin-top: 10px;
+        display: block;
+      }
+      form{
+        border-radius: 10px;
+      }
+      checkbox{
+        display : flex;
+      }
+    </style>
+
+<form action="https">
+    <h2>Personal Information</h2>
+    <div > <label for="fn">Fullname</label> :<br><input type="text" required id="fn"><br></div> 
+  <div><label for="gender">Gender</label>  : <input type="radio" name="gn" value="M" required id="gender">Male 
+     <input type="radio" name="gn" value="f">Female
+    <br></div> 
+   <div> <label for="em">Email </label>: <input type="email" required id="em"><br></div> 
+   <div><label for="no">Contact</label>  : <input type="tel" pattern="[0-9]" id="no"><br></div> 
+   <div> <label for="dob">Date of birth</label> : <input type="date" required id="dob"><br></div> 
+
+   <div><label for="adress">Adress</label>: <textarea rows="4"></textarea> <br> </div>
+  
+     <h3>Academic details</h3>
+     <div> <label for="Branch">Branch</label>:
+ <select >
+    <option value="">--select---</option>
+    <option value="CSE">CSE</option>
+    <option value="ECE">ECE</option>
+    <option value="MECH">MECH</option>
+    <option value="CIVIL">CVIIL</option>
+    <option value="EEE">EEE</option>
+ </select>
+    <br></div>
+
+   <div><label for="lk">Languages Known</label> : <input type="checkbox" name="cb" value="telugu" >Telugu
+  <input type="checkbox" name="cb" value="hin">Hindi
+  <input type="checkbox" name="cb" value="eng">English
+  <input type="checkbox" name="cb" value="tam">Tamil</div> 
+    
+
+<br>
+<div><label for="ur">Upload Resume</label>: <input type="file"><br></div>
+<div style="text-align: center;">
+  <button type="submit">Submit</button>
+</div>
+<br>
+</form>
+</body>
+</html>

@@ -1,0 +1,14 @@
+img{
+    float: left;
+    width: 100px;
+    height: 100px;
+}
+.header {
+    text-align: center;
+    background-color:red;
+    padding: 20px;
+}
+.header h1{
+    color: white;
+    font-size: medium;
+}
