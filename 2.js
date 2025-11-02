@@ -17,5 +17,7 @@
         const result = sumAndProduct(numbers);  
         console.log("Sum:", result.sum);
         console.log("Product:", result.product);
+    
     </script>
+    </body>
 </html>
