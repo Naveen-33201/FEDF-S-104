@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <button onclick="getname()">Enter your name</button>  
+  <script>
+    function getname() {
+        const name = prompt("Please enter your name:");
+        if (name) {
+            alert(`Hello, ${name}!`);
+        } else {
+            alert("No name entered.");
+        }
+    }
+
+  </script>
+</body>
+</html>
